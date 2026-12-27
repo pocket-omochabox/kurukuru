@@ -4,6 +4,9 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
 <title>くるくるつなぎ</title>
+<meta name="description" content="">
+<meta property="og:title" content="くるくるつなぎ">
+<meta property="og:description" content="">
 <style>
   * {
     box-sizing: border-box;
@@ -20,7 +23,7 @@
     font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", sans-serif;
     transition: background-color 0.35s ease, color 0.35s ease;
   }
-  /* お花：優しいパステルラベンダーの背景 */
+  /* おはな：優しいパステルラベンダーの背景 */
   body.theme-flower {
     background: radial-gradient(circle at center, #c2b2de 0%, #a591c9 100%);
     color: #3d314a;
@@ -118,7 +121,7 @@
     border-radius: 22px; display: grid; gap: 8px; position: relative;
     transition: background-color 0.35s ease, box-shadow 0.35s ease;
   }
-  /* お花：花びらをイメージした可愛いローズピンクの木枠 */
+  /* おはな：花びらをイメージした可愛いローズピンクの木枠 */
   body.theme-flower #wood-frame { background: #d98b96; box-shadow: 0 16px 34px rgba(55, 38, 75, 0.32), inset 0 2px 4px rgba(110, 45, 55, 0.32), inset 0 -2px 2px rgba(255, 235, 240, 0.65); }
   /* おうち：濃い夜空の濃紺（ミッドナイトネイビー）の木枠 */
   body.theme-house #wood-frame { background: #1e283a; box-shadow: 0 16px 34px rgba(35, 12, 8, 0.6), inset 0 2px 5px rgba(8, 12, 22, 0.55), inset 0 -1px 2px rgba(180, 205, 255, 0.25); }
@@ -185,7 +188,7 @@
         </div>
       </div>
       <div id="theme-bar">
-        <button class="theme-tab active" id="tab-flower" onclick="setTheme('flower')">&#127800; お花</button>
+        <button class="theme-tab active" id="tab-flower" onclick="setTheme('flower')">&#127800; おはな</button>
         <button class="theme-tab" id="tab-house" onclick="setTheme('house')">&#127968; おうち</button>
         <button class="theme-tab" id="tab-fish" onclick="setTheme('fish')">&#128032; おさかな</button>
       </div>
